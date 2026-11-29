@@ -27,19 +27,19 @@ The figures produced by the scripts are in [`figures/`](figures/).
 
 ### Root convergence, full plane
 
-![Root convergence, full plane](figures/zcotz_roots_full_plane.png)
+![Root convergence, full plane](zcotz_roots_full_plane.png)
 
 ### Root convergence, zoom at z = 0
 
-![Root convergence, zoom](figures/zcotz_roots_zoom.png)
+![Root convergence, zoom](zcotz_roots_zoom.png)
 
 ### Escape time, full plane
 
-![Escape time, full plane](figures/zcotz_escape_full_plane.png)
+![Escape time, full plane](zcotz_escape_full_plane.png)
 
 ### Escape time, zoom at z = 0
 
-![Escape time, zoom](figures/zcotz_escape_zoom.png)
+![Escape time, zoom](zcotz_escape_zoom.png)
 
 ## Requirements
 
@@ -69,3 +69,7 @@ Each script saves a PNG in the current folder.
 ### Memory and run time
 
 These grids are large and need many gigabytes of RAM. For a quick preview, lower `width, height` near the top of a script (for example to `1920, 1080`) and reduce the dpi passed to `plt.savefig`. To look at a different region in the zoom scripts, change `center_x`, `center_y` and `zoom`.
+
+## Author
+
+Sayantan Chakraborty
